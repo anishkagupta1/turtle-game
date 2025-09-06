@@ -1,0 +1,47 @@
+body {
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background: #87CEEB;
+font-family: Arial, sans-serif;
+}
+
+
+#gameArea {
+position: relative;
+width: 600px;
+height: 400px;
+background: lightgreen;
+border: 5px solid darkgreen;
+overflow: hidden;
+}
+
+
+#turtle {
+position: absolute;
+width: 40px;
+height: 40px;
+background: url('https://i.ibb.co/DYTrq1W/turtle.png') no-repeat center/cover;
+top: 180px;
+left: 280px;
+}
+
+
+.obstacle {
+position: absolute;
+width: 40px;
+height: 40px;
+background: brown;
+}
+
+
+#score {
+position: absolute;
+top: 10px;
+left: 10px;
+font-size: 20px;
+font-weight: bold;
+color: darkblue;
+}
